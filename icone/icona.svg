@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#52000f"/>
-  <path d="M256 0h256v512H256z" fill="#120a0e"/>
-  <g fill="none" stroke-width="40" stroke-linecap="round">
-    <path d="M256 256C214 186 176 166 142 166a90 90 0 0 0 0 180c34 0 72-20 114-90" stroke="#fbeedf"/>
-    <path d="M256 256c42-70 80-90 114-90a90 90 0 0 1 0 180c-34 0-72-20-114-90" stroke="#d982bd"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="luce" cx=".85" cy="0" r="1"><stop stop-color="#38383d"/><stop offset="1" stop-color="#0a0a0b"/></radialGradient>
+    <linearGradient id="cupido" x1="0" y1="129" x2="0" y2="212" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#a6a6ae"/></linearGradient>
+    <linearGradient id="endless" x1="0" y1="304" x2="0" y2="386" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#a6a6ae"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#luce)"/>
+  <g font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-weight="600" text-anchor="middle" letter-spacing="-3">
+    <text x="256" y="210" font-size="116" fill="url(#cupido)">Cupido</text>
+    <text x="256" y="276" font-size="58" font-weight="400" letter-spacing="0" fill="#b4b4bc">x</text>
+    <text x="256" y="386" font-size="116" fill="url(#endless)">Endless</text>
   </g>
 </svg>
