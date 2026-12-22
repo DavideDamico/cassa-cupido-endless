@@ -1,5 +1,5 @@
-const VERSIONE = "2026-12-22T00:23:57.304Z"
-const FILE = ["./","manifest.webmanifest","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","assets/index-Ddli7oSH.js","assets/index-Da8C7PV5.css"]
+const VERSIONE = "2026-12-22T03:28:35.049Z"
+const FILE = ["./","manifest.webmanifest","icone/icona-180.png","icone/icona-192.png","icone/icona-512.png","icone/icona.svg","assets/index-5hqyhNz3.js","assets/index-ChBQqC4g.css"]
 // VERSIONE e FILE sono aggiunti durante la build (vite.config.ts).
 // Conserva solo i file dell'app. I dati dei conti non passano mai di qui.
 const CACHE = 'cassa-' + VERSIONE
